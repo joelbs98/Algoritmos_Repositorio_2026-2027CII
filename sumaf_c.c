@@ -32,6 +32,10 @@ int main()
             suma = suma + matriz[i][j];
         }
         printf("Fila %d: %d\n", i + 1, suma);
+        if (suma > 10)
+        {
+            printf("La suma de la fila %d es mayor a 10\n", i + 1);
+        }
     }
 
     printf("Suma de columnas:\n");
